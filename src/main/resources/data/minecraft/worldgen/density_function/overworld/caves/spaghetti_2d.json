@@ -13,11 +13,11 @@
           "y_scale": 1.0
         },
         "noise": "minecraft:spaghetti_2d",
-        "rarity_value_mapper": "type_2"
+        "rarity_value_mapper": "type_1"
       },
       "argument2": {
         "type": "minecraft:mul",
-        "argument1": 0.083,
+        "argument1": 0.2,
         "argument2": "minecraft:overworld/caves/spaghetti_2d_thickness_modulator"
       }
     },
@@ -45,9 +45,9 @@
             },
             "argument2": {
               "type": "minecraft:y_clamped_gradient",
-              "from_value": 8.0,
+              "from_value": 4.0,
               "from_y": -128,
-              "to_value": -40.0,
+              "to_value": -30.0,
               "to_y": 480
             }
           }
