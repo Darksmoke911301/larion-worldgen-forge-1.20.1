@@ -1,0 +1,30 @@
+{
+  "mappings": {
+    "com/badgerson/larion/mixin/CaveWorldCarverMixin": {
+      "getCaveBound": "Lnet/minecraft/world/level/levelgen/carver/CaveWorldCarver;m_6208_()I"
+    },
+    "com/badgerson/larion/mixin/NoiseChunkGeneratorMixin": {
+      "createFluidPicker": "Lnet/minecraft/world/level/levelgen/NoiseBasedChunkGenerator;m_247703_(Lnet/minecraft/world/level/levelgen/NoiseGeneratorSettings;)Lnet/minecraft/world/level/levelgen/Aquifer$FluidPicker;"
+    },
+    "com/badgerson/larion/mixin/SurfaceRulesContextAccessor": {
+      "chunk": "f_189540_:Lnet/minecraft/world/level/chunk/ChunkAccess;",
+      "blockX": "f_189546_:I",
+      "blockZ": "f_189547_:I"
+    }
+  },
+  "data": {
+    "searge": {
+      "com/badgerson/larion/mixin/CaveWorldCarverMixin": {
+        "getCaveBound": "Lnet/minecraft/world/level/levelgen/carver/CaveWorldCarver;m_6208_()I"
+      },
+      "com/badgerson/larion/mixin/NoiseChunkGeneratorMixin": {
+        "createFluidPicker": "Lnet/minecraft/world/level/levelgen/NoiseBasedChunkGenerator;m_247703_(Lnet/minecraft/world/level/levelgen/NoiseGeneratorSettings;)Lnet/minecraft/world/level/levelgen/Aquifer$FluidPicker;"
+      },
+      "com/badgerson/larion/mixin/SurfaceRulesContextAccessor": {
+        "chunk": "f_189540_:Lnet/minecraft/world/level/chunk/ChunkAccess;",
+        "blockX": "f_189546_:I",
+        "blockZ": "f_189547_:I"
+      }
+    }
+  }
+}

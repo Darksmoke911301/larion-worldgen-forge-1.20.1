@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Implementation-Title: larion-forge-1.20.1
+MixinConfigs: larion.mixins.json
+Implementation-Version: 4.3.1
+Specification-Vendor: Badgerson
+Built-On-Minecraft: 1.20.1
+Specification-Title: Larion World Generation
+Specification-Version: 4.3.1
+Implementation-Vendor: Badgerson
+

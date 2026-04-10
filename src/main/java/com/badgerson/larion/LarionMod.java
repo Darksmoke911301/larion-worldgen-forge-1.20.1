@@ -8,11 +8,17 @@ import net.minecraft.world.level.levelgen.DensityFunction;
 import net.minecraft.world.level.levelgen.SurfaceRules;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.RegistryObject;
 
 @Mod(Constants.MOD_ID)
 public class LarionMod {
+
+	// No-arg constructor required by Forge 1.20.1
+	public LarionMod() {
+		this(FMLJavaModLoadingContext.get().getModEventBus());
+	}
 
 	private static final DeferredRegister<Codec<? extends DensityFunction>> DENSITY_FUNCTION_TYPES = DeferredRegister
 			.create(Registries.DENSITY_FUNCTION_TYPE, Constants.MOD_ID);
